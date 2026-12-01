@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-30T13:47:20.029Z",
+  "scrapedAt": "2026-12-01T05:49:12.855Z",
   "known": {
     "ours": [
       4948919,
@@ -94,6 +94,15 @@
           "externalUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2026-12-20/"
         },
         {
+          "date": "2026-12-22",
+          "time": "12:30",
+          "status": "available",
+          "venue": "Teatro Escondido Gran Vía",
+          "city": "Madrid",
+          "buyUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2026-12-22/?widget",
+          "externalUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2026-12-22/"
+        },
+        {
           "date": "2026-12-23",
           "time": "12:30",
           "status": "available",
@@ -130,6 +139,24 @@
           "externalUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2026-12-27/"
         },
         {
+          "date": "2026-12-28",
+          "time": "12:30",
+          "status": "available",
+          "venue": "Teatro Escondido Gran Vía",
+          "city": "Madrid",
+          "buyUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2026-12-28/?widget",
+          "externalUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2026-12-28/"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "12:30",
+          "status": "available",
+          "venue": "Teatro Escondido Gran Vía",
+          "city": "Madrid",
+          "buyUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2026-12-29/?widget",
+          "externalUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2026-12-29/"
+        },
+        {
           "date": "2026-12-30",
           "time": "12:30",
           "status": "available",
@@ -164,6 +191,15 @@
           "city": "Madrid",
           "buyUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2027-01-03/?widget",
           "externalUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2027-01-03/"
+        },
+        {
+          "date": "2027-01-04",
+          "time": "12:30",
+          "status": "available",
+          "venue": "Teatro Escondido Gran Vía",
+          "city": "Madrid",
+          "buyUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2027-01-04/?widget",
+          "externalUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2027-01-04/"
         },
         {
           "date": "2027-01-05",
