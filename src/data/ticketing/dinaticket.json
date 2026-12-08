@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-07T13:34:59.823Z",
+  "scrapedAt": "2026-12-08T04:26:00.923Z",
   "known": {
     "ours": [
       4948919,
@@ -394,17 +394,18 @@
       },
       "category": "Magia",
       "description": [
+        "Este show incluye consumición",
         "¿Te imaginas quedarte sin palabras igual que Risto Mejide en Got Talent? Ahora puedes vivirlo en directo con \"Sin Palabras\", el nuevo espectáculo de Chap que llega a Madrid después de sorprender en escenarios de todo el mundo.",
         "Y no, no es un show mudo. Hay humor, hay complicidad y hay conversación con el público. Pero cuando termina cada número, ya no sabes qué decir. Chap fusiona mentalismo, magia, tecnología y emoción en una experiencia inmersiva pensada para dejarte con la boca abierta y sin explicación posible. Si buscas un plan diferente en Madrid, este es el show perfecto para una noche que vas a querer contar? si encuentras las palabras.",
         "No te pierdas la magia que ha recorrido Latinoamérica, Estados Unidos, Europa y Oriente Medio. Hazte ya con tus entradas y prepárate para salir del teatro sin palabras, en pleno corazón de Madrid."
       ],
       "highlights": [],
-      "venue": "Teatro Escondido Gran Vía",
-      "venueAddress": "C de las Tres Cruces, 12",
+      "venue": "Collage Madrid",
+      "venueAddress": "Calle de Manuel Silvela, 6",
       "location": "Madrid",
       "geo": {
-        "lat": 40.41965,
-        "lon": -3.7026
+        "lat": 40.42911,
+        "lon": -3.6984
       },
       "duration": 60,
       "minAge": null,
@@ -415,7 +416,7 @@
           "date": "2026-12-13",
           "time": "16:30",
           "status": "available",
-          "venue": "Teatro Escondido Gran Vía",
+          "venue": "Collage Madrid",
           "city": "Madrid",
           "buyUrl": "https://www.dinaticket.com/es/provider/20845/event/4957678/fecha-2026-12-13/?widget",
           "externalUrl": "https://www.dinaticket.com/es/provider/20845/event/4957678/fecha-2026-12-13/"
@@ -426,11 +427,11 @@
           "provider": 20845,
           "event": 4957678,
           "sourceUrl": "https://www.dinaticket.com/es/provider/20845/event/4957678",
-          "venue": "Teatro Escondido Gran Vía"
+          "venue": "Collage Madrid"
         }
       ],
       "venues": [
-        "Teatro Escondido Gran Vía"
+        "Collage Madrid"
       ],
       "images": [
         {
