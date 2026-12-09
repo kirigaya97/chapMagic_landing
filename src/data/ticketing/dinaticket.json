@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-08T04:26:00.923Z",
+  "scrapedAt": "2026-12-09T21:08:38.702Z",
   "known": {
     "ours": [
       4948919,
@@ -218,24 +218,17 @@
           "h": 462,
           "w": 880,
           "orient": "landscape",
-          "source": "https://cdn.atrapalo.com/common/photo/event/4/9/5/5854/1839295/vertic_880_0.jpg"
+          "source": "https://cdn.atrapalo.com/common/photo/event/4/9/5/5854/1839354/vertic_880_0.jpg"
         },
         {
           "file": "la-magia-de-la-navidad/la-magia-de-la-navidad-03.jpg",
           "h": 462,
           "w": 880,
           "orient": "landscape",
-          "source": "https://cdn.atrapalo.com/common/photo/event/4/9/5/5854/1839354/vertic_880_0.jpg"
-        },
-        {
-          "file": "la-magia-de-la-navidad/la-magia-de-la-navidad-04.jpg",
-          "h": 400,
-          "w": 300,
-          "orient": "portrait",
           "source": "https://cdn.atrapalo.com/common/photo/event/4/9/5/5854/1839739/vertic_880_0.jpg"
         },
         {
-          "file": "la-magia-de-la-navidad/la-magia-de-la-navidad-05.jpg",
+          "file": "la-magia-de-la-navidad/la-magia-de-la-navidad-04.jpg",
           "h": 400,
           "w": 300,
           "orient": "portrait",
@@ -387,7 +380,7 @@
       "id": "sin-palabras",
       "name": "Sin Palabras",
       "sourceName": "Chap Magic - Sin Palabras",
-      "artist": "",
+      "artist": "Chap Magic",
       "ticketing": {
         "provider": 20845,
         "event": 4957678
