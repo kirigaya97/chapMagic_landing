@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-11T23:36:30.225Z",
+  "scrapedAt": "2026-12-12T14:51:38.407Z",
   "known": {
     "ours": [
       4948919,
@@ -40,15 +40,6 @@
       "priceFrom": 12,
       "priceFull": 15,
       "performances": [
-        {
-          "date": "2026-12-12",
-          "time": "12:30",
-          "status": "available",
-          "venue": "Teatro Escondido Gran Vía",
-          "city": "Madrid",
-          "buyUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2026-12-12/?widget",
-          "externalUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2026-12-12/"
-        },
         {
           "date": "2026-12-13",
           "time": "12:30",
