@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2027-01-01T17:29:07.158Z",
+  "scrapedAt": "2027-01-02T16:19:26.921Z",
   "known": {
     "ours": [
       4948919,
@@ -40,15 +40,6 @@
       "priceFrom": 12,
       "priceFull": 15,
       "performances": [
-        {
-          "date": "2027-01-02",
-          "time": "12:30",
-          "status": "available",
-          "venue": "Teatro Escondido Gran Vía",
-          "city": "Madrid",
-          "buyUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2027-01-02/?widget",
-          "externalUrl": "https://www.dinaticket.com/es/provider/20845/event/4955854/fecha-2027-01-02/"
-        },
         {
           "date": "2027-01-03",
           "time": "12:30",
